@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --ink: #0f172a;
+  --surface: #f8fafc;
+  --glow-lime: rgba(163, 230, 53, 0.35);
+  --glow-emerald: rgba(52, 211, 153, 0.25);
+}
+
+/* GOOD: Base styles for clean UI */
+body {
+  @apply text-slate-900;
+  background-color: var(--surface);
+  background-image:
+    radial-gradient(600px circle at 10% 0%, var(--glow-lime), transparent 60%),
+    radial-gradient(500px circle at 90% 10%, var(--glow-emerald), transparent 60%);
+  font-family: 'Work Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes float {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -16px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
